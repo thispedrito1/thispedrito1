@@ -1,87 +1,28 @@
-<div align="center">
+# Pedro Luis Sánchez
 
-```
-██████╗ ███████╗██████╗ ██████╗  ██████╗
-██╔══██╗██╔════╝██╔══██╗██╔══██╗██╔═══██╗
-██████╔╝█████╗  ██║  ██║██████╔╝██║   ██║
-██╔═══╝ ██╔══╝  ██║  ██║██╔══██╗██║   ██║
-██║     ███████╗██████╔╝██║  ██║╚██████╔╝
-╚═╝     ╚══════╝╚═════╝ ╚═╝  ╚═╝ ╚═════╝
-```
+**AI Engineer | Agentes LLM, RAG y automatización**
 
-### `< Hola, soy Pedro />` 👋
+Convierto procesos de negocio manuales en automatizaciones con IA. Tengo dos plataformas en producción que usan LLMs a diario.
 
-**AI Engineering Student** · Building things with code & curiosity
+## En producción (código privado)
 
+- **Plataforma de peritaje · Euro Perito:** unos 90 expedientes al mes. Importa los expedientes automáticamente desde 4 plataformas de aseguradoras y redacta informes con IA que aprueba un supervisor.
+- **[Stocka](https://stocka-app.online):** SaaS de inventario y caja para tiendas de Venezuela. Su agente, Panabot, propone acciones y el dueño las aprueba; los números los calcula el código, no el modelo.
 
-[![Gmail](https://img.shields.io/badge/Email-thispedrito1@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:thispedrito1@gmail.com)
+## Proyectos
 
-</div>
+- **[HealthCore](https://github.com/4GeeksAcademy/sp-aie-thispedrito1-project./tree/main/data/pipelines/rfp_intake):** sistema multiagente con LangGraph que responde licitaciones, con protección de datos médicos, tres evaluadores y aprobación humana. Más de 140 tests. Proyecto del programa de AI Engineering de 4Geeks Academy.
+- **[SnackCheck](https://github.com/thispedrito1/snackcheck-n8n):** de un código de barras a un veredicto nutricional, con n8n, Open Food Facts e IA.
+- **[Reconocimiento facial](https://github.com/thispedrito1/face-recognition-lab):** identifica personas con la webcam y lo dice en voz alta, en Python y en el navegador.
+- **Prisma (privado):** asistente personal multiagente para email, WhatsApp, código, domótica y voz.
 
----
+## Stack
 
-## 🧑‍💻 Sobre mí
+- **IA:** LangGraph, RAG, Qdrant, MCP, evaluación de LLMs, guardrails
+- **Backend:** Python, FastAPI, Pydantic, Celery, Redis, PostgreSQL
+- **Frontend:** TypeScript, Next.js, React, Tailwind CSS
+- **Automatización y DevOps:** n8n, Docker, GitHub Actions, pytest, Playwright
 
-Soy estudiante de **AI Engineering**, aprendiendo a combinar el desarrollo web con la inteligencia artificial para construir proyectos útiles y creativos. Me apasiona explorar cómo la IA puede potenciar el trabajo de un desarrollador.
+## Contacto
 
----
-
-## 🛠️ Habilidades & Tecnologías
-
-<div align="center">
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![AI](https://img.shields.io/badge/AI%20Assisted-Dev-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)
-
-</div>
-
----
-
-## 🚀 Proyectos del Bootcamp
-
-### 🎨 Proyecto 1 — HTML & CSS
-> Proyecto de creacion de una postalcard desarrollado durante el bootcamp de AI Engineering, combinando estructuras HTML semánticas con estilos CSS modernos.
-
-[![Ver proyecto](https://img.shields.io/badge/Ver%20en%20GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/thispedrito1)
-
----
-
-### 🤖 Proyecto 2 — JavaScript + IA
-> Ejercicio practico  JavaScript desarrollada con asistencia de inteligencia artificial, explorando cómo la IA puede acelerar y mejorar el proceso de desarrollo.
-
-[![Ver proyecto](https://img.shields.io/badge/Ver%20en%20GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/thispedrito1)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Pedro's GitHub stats](https://github-readme-stats.vercel.app/api?username=thispedrito1&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=thispedrito1&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400)
-
-</div>
-
----
-
-## 📬 Contacto
-
-<div align="center">
-
-¿Quieres colaborar o simplemente saludar? ¡Escríbeme! 😊
-
-
-[![Gmail](https://img.shields.io/badge/thispedrito1@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thispedrito1@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=thispedrito1&color=blueviolet&style=flat-square" alt="Profile views"/>
-  
-  
-</div>
+[LinkedIn](https://www.linkedin.com/in/pedro-luis-sanchez99/) · [thispedrito1@gmail.com](mailto:thispedrito1@gmail.com) · A Coruña, España
