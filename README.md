@@ -11,7 +11,7 @@ Convierto procesos de negocio manuales en automatizaciones con IA. Tengo dos pla
 
 ## Proyectos
 
-- **[HealthCore](https://github.com/4GeeksAcademy/sp-aie-thispedrito1-project./tree/main/data/pipelines/rfp_intake):** sistema multiagente con LangGraph que responde licitaciones, con protección de datos médicos, tres evaluadores y aprobación humana. Más de 140 tests. Proyecto del programa de AI Engineering de 4Geeks Academy.
+- **[HealthCore](https://github.com/thispedrito1/sp-aie-thispedrito1-project.):** sistema multiagente con LangGraph que responde licitaciones, con protección de datos médicos, tres evaluadores y aprobación humana. Más de 140 tests. Proyecto del programa de AI Engineering de 4Geeks Academy.
 - **[SnackCheck](https://github.com/thispedrito1/snackcheck-n8n):** de un código de barras a un veredicto nutricional, con n8n, Open Food Facts e IA.
 - **[Reconocimiento facial](https://github.com/thispedrito1/face-recognition-lab):** identifica personas con la webcam y lo dice en voz alta, en Python y en el navegador.
 - **Prisma (privado):** asistente personal multiagente para email, WhatsApp, código, domótica y voz.
